@@ -60,7 +60,7 @@
 
   ## Cachix caches to use in CI
   ## Below we list some standard ones
-  cachix.coq = { };
+  cachix.coq.authToken = "CACHIX_AUTH_TOKEN";
   cachix.math-comp = { };
   cachix.coq-community = { };
 
